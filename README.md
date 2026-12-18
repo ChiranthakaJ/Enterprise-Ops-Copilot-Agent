@@ -86,7 +86,7 @@ Enterprise-Ops-Copilot-Agent/
 
 * **[Public IT HR Policies (`SOP-HR-112`) — Part 02 (with Citations)](screenshots/Testing-With-Owner-User/SharePoint-Document-Library-Public-IT-HR-Policies-Part-02.png)**
 
-  ![Full Access - Public IT HR Policies Part 02](screenshots/screenshots/Testing-With-Owner-User/SharePoint-Document-Library-Public-IT-HR-Policies-Part-02.png)
+  ![Full Access - Public IT HR Policies Part 02](screenshots/Testing-With-Owner-User/SharePoint-Document-Library-Public-IT-HR-Policies-Part-02.png)
 
 * **[Restricted HR Executive (`EXEC-2026-Q4`) — Authorized Reference & Compliance Notice](screenshots/Testing-With-Owner-User/SharePoint-Document-Library-Restricted-HR-Executive.png)**
 
