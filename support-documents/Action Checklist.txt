@@ -1,0 +1,20 @@
+Milestones
+-----------------------------------------------------------------
+
+1. Created an Unmanaged Solution - Enterprise Ops Agent
+
+2. Created 3 Global 'Choices'
+	1. Request Category
+	2. Request Priority
+	3. Ticket Status
+
+3. Created the Dataverse Table 'Service Request' with Primary Column - Ticket Number (ops_TicketNumber --> ops_ticketnumber)
+
+4. Publish all the customizations - DONE
+
+5. Created 2 SharePoint Document Libraries
+	1. Public IT HR Policies - Accessible by All
+	2., Restricted HR Executive - Inheritance broken and locked down exclusively to Enterprise Operations Hub Owners
+
+6. Created 3 Power Automate Cloud Flows
+	1. 
